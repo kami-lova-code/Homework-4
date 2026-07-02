@@ -39,7 +39,7 @@ public class Main {
         }
         int pupilAge = 13;
         if (pupilAge >= 7 && pupilAge <= 17) {
-            System.out.println("Если возраст человека равен " + pupilAge + ",то ему нужно ходить в школу. ");
+            System.out.println("если возраст человека равен " + pupilAge + ",то ему нужно ходить в школу. ");
         }
 
         int studentAge = 20;
