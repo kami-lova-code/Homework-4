@@ -49,7 +49,7 @@ public class Main {
 
         int workerAge = 25;
         if (workerAge > 24) {
-            System.out.println("если возраст человека равен " + workerAge + ",то ему нужно ходить на работу. ");
+            System.out.println("Если возраст человека равен " + workerAge + ",то ему нужно ходить на работу. ");
         }
 
         int babyAge = 3;
