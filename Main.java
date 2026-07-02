@@ -100,7 +100,7 @@ public class Main {
         } else if (two >= one && two >= three) {
             System.out.println(two + "- наибольшее число ");
         } else {
-            System.out.println(three + "- наибольшое число ");
+            System.out.println(three + "- это наибольшое число ");
         }
 
         }
