@@ -3,55 +3,49 @@
 public class Main {
 
     public static void main(String[] args) {
-        int age1 = 20;
-        if (age1 >= 18) {
-            System.out.println("Если возраст человека равен " + age1 + ",то он совершеннолетний. ");
+        int ageOne = 20;
+        if (ageOne >= 18) {
+            System.out.println("Если возраст человека равен " + ageOne + ",то он совершеннолетний. ");
+        } else if (ageOne<18) {
+            System.out.println("Если возраст человека равен " + ageOne + ",то он не достиг совершеннолетия,нужно немного подождать. ");
         }
-        if (age1 < 18) {
-            System.out.println("Если возраст человека равен " + age1 + ",то он не достиг совершеннолетия,нужно немного подождать. ");
-        }
-
-        int age2 = 15;
-        if (age2 >= 18) {
-            System.out.println("Если возраст человека равен " + age2 + ",то он совершеннолетний. ");
-        }
-        if (age2 < 18) {
-            System.out.println("Если возраст человека равен " + age2 + ",то он не достиг совершеннолетия,нужно немного подождать. ");
+        int ageTwo = 15;
+        if (ageTwo >= 18) {
+            System.out.println("Если возраст человека равен " + ageTwo + ",то он совершеннолетний. ");
+        } else if (ageTwo < 18) {
+            System.out.println("Если возраст человека равен " + ageTwo + ",то он не достиг совершеннолетия,нужно немного подождать. ");
         }
 
 
-        int temperature1 = 2;
-        if (temperature1 < 5) {
-            System.out.println("На улице " + temperature1 + " градуса,нужно надеть шапку. ");
-        }
-        if (temperature1 >= 5) {
-            System.out.println("На улице " + temperature1 + " градусов,можно идти без шапки. ");
+        int temperatureOne = 2;
+        if (temperatureOne < 5) {
+            System.out.println("На улице " + temperatureOne + " градуса,нужно надеть шапку. ");
+        } else if (temperatureOne >= 5) {
+            System.out.println("На улице " + temperatureOne + " градусов,можно идти без шапки. ");
         }
 
-        int temperature2 = 12;
-        if (temperature2 < 5) {
-            System.out.println("На улице " + temperature2 + " градусов,нужно надеть шапку. ");
-        }
-        if (temperature2 >= 5) {
-            System.out.println("На улице " + temperature2 + " градусов,можно идти без шапки. ");
+        int temperatureTwo = 12;
+        if (temperatureTwo < 5) {
+            System.out.println("На улице " + temperatureTwo + " градусов,нужно надеть шапку. ");
+        } else if (temperatureTwo >= 5) {
+            System.out.println("На улице " + temperatureTwo + " градусов,можно идти без шапки. ");
         }
 
 
-        int speed1 = 85;
-        if (speed1 > 60) {
-            System.out.println("Если скорость " + speed1 + " км/ч,то придётся заплатить штраф. ");
-        }
-        if (speed1 <= 60) {
-            System.out.println("Если скорость " + speed1 + ", км/ч,то можно ездить спокойно. ");
+        int speedOne = 85;
+        if (speedOne > 60) {
+            System.out.println("Если скорость " + speedOne + " км/ч,то придётся заплатить штраф. ");
+        } else if (speedOne < 60) {
+            System.out.println("Если скорость " + speedOne + ", км/ч,то можно ездить спокойно. ");
         }
 
-        int speed2 = 50;
-        if (speed2 > 60) {
-            System.out.println("Если скорость " + speed2 + " км/ч,то придётся заплатить штраф . ");
+        int speedTwo = 50;
+        if (speedTwo > 60) {
+            System.out.println("Если скорость " + speedTwo + " км/ч,то придётся заплатить штраф . ");
+        } else if (speedTwo < 60) {
+            System.out.println("Если скорость " + speedTwo + " км/ч,то можно ездить спокойно. ");
         }
-        if (speed2 <= 60) {
-            System.out.println("Если скорость " + speed2 + " км/ч,то можно ездить спокойно. ");
-        }
+
 
         int humanAge1 = 4;
         if (humanAge1 >= 2 && humanAge1 <= 6) {
@@ -151,7 +145,7 @@ public class Main {
                 System.out.println("Есть стоячее место. ");
             }
         } else {
-            System.out.println("Вагон полностью забит.");
+            System.out.println("Вагон полностью забит");
         }
         int passengers2 = 75;
         if (passengers2 < 102) {
