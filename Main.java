@@ -169,7 +169,7 @@ public class Main {
                 System.out.println("Есть стоячее место. ");
             }
         } else {
-            System.out.println("Вагон полностью забит. ");
+            System.out.println("Вагон полностью забит.");
         }
 
         int one = 1;
